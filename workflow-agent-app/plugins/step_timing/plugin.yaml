@@ -1,8 +1,0 @@
-name: step_timing
-display_name: 步骤耗时统计（示例插件）
-entry: plugin.py
-enabled: true
-hooks:
-  - on_step_start
-  - on_step_end
-  - on_pipeline_end
