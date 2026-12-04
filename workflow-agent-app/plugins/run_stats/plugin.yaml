@@ -1,0 +1,9 @@
+name: run_stats
+display_name: 运行日志统计（示例插件）
+entry: plugin.py
+enabled: true
+hooks:
+  - on_pipeline_start
+  - on_step_start
+  - on_step_end
+  - on_pipeline_end

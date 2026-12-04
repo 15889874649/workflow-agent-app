@@ -1,0 +1,7 @@
+# 参考图版式（场景）：id 即文件名（不带 .yaml），新增版式 = 新增一个同结构 yaml，不改代码
+id: loc-portrait-top-front-reverse
+type: location
+name: 竖版场景·俯视/正面/反打
+aspect: "9:16"
+partitions: 3 分区纵向排列：俯视平面 / 正视角 / 反打视角，同一空间布局与光线
+is_default: true
