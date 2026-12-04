@@ -1,0 +1,7 @@
+# 参考图版式（道具）：id 即文件名（不带 .yaml），新增版式 = 新增一个同结构 yaml，不改代码
+id: item-clean-single
+type: item
+name: 道具·纯色背景单物体
+aspect: "1:1"
+partitions: 单物体居中特写，无分区；纯色无缝背景、无环境、无人手、产品图打光
+is_default: true

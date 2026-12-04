@@ -1,0 +1,7 @@
+# 参考图版式（角色）：id 即文件名（不带 .yaml），新增版式 = 新增一个同结构 yaml，不改代码
+id: char-landscape-closeup-triview
+type: character
+name: 横版角色·特写+三视图
+aspect: "16:9"
+partitions: 4 分区横向并排：左侧头肩特写 + 正面全身 / 侧面全身 / 背面全身
+is_default: true

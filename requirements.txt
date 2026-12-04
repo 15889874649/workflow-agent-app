@@ -1,0 +1,6 @@
+# 尽量轻量：YAML 配置用 PyYAML；网络用 httpx（流式支持好、超时控制清晰）。
+# api_client 在 httpx 缺失时会降级到标准库 urllib（非流式），mock 测试不依赖网络库。
+PyYAML>=6.0
+httpx>=0.27
+# 引擎阶段（Step7 图片落位转 PNG、Step9 缩略图生成）用 Pillow。
+Pillow>=10.0
